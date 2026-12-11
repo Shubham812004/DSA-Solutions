@@ -10,11 +10,11 @@
 
 <!-- codeledger:gamification:start -->
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://shubham812004.github.io/DSA-Solutions/badges/card-light.svg?v=4415-0-232-2026-12-11">
-  <img src="https://shubham812004.github.io/DSA-Solutions/badges/card.svg?v=4415-0-232-2026-12-11" alt="Streak card" width="420">
+  <source media="(prefers-color-scheme: light)" srcset="https://shubham812004.github.io/DSA-Solutions/badges/card-light.svg?v=4415-0-232-2026-12-12">
+  <img src="https://shubham812004.github.io/DSA-Solutions/badges/card.svg?v=4415-0-232-2026-12-12" alt="Streak card" width="420">
 </picture>
 
-![Streak](https://shubham812004.github.io/DSA-Solutions/badges/streak.svg?v=4415-0-232-2026-12-11) ![Points](https://shubham812004.github.io/DSA-Solutions/badges/points.svg?v=4415-0-232-2026-12-11) ![Level](https://shubham812004.github.io/DSA-Solutions/badges/level.svg?v=4415-0-232-2026-12-11) ![Freezes](https://shubham812004.github.io/DSA-Solutions/badges/freezes.svg?v=4415-0-232-2026-12-11)
+![Streak](https://shubham812004.github.io/DSA-Solutions/badges/streak.svg?v=4415-0-232-2026-12-12) ![Points](https://shubham812004.github.io/DSA-Solutions/badges/points.svg?v=4415-0-232-2026-12-12) ![Level](https://shubham812004.github.io/DSA-Solutions/badges/level.svg?v=4415-0-232-2026-12-12) ![Freezes](https://shubham812004.github.io/DSA-Solutions/badges/freezes.svg?v=4415-0-232-2026-12-12)
 
 🩸 First Blood · 🔟 Ten Down · 💯 Century · 🔥 Week On Fire · 🎯 Well Rounded · ⚡ Double Day · 🪃 Comeback · ⭐ Engineer
 <!-- codeledger:gamification:end -->
